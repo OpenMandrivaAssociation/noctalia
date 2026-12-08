@@ -1,5 +1,5 @@
 Name:           noctalia
-Version:	5.6.0
+Version:	5.7.0
 Release:        1
 Summary:        A sleek, customizable desktop shell crafted for Wayland.
 License:        MIT
